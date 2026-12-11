@@ -24,11 +24,15 @@
       {% endfor %}
     </ul>
 
+    {% assign has_cofirst = false %}{% assign has_corr = false %}
+    {% for pub in publications.working_papers %}{% for author in pub.authors %}{% if author.coauthor %}{% assign has_cofirst = true %}{% endif %}{% if author.corresponding %}{% assign has_corr = true %}{% endif %}{% endfor %}{% endfor %}
+    {% if has_cofirst or has_corr %}
     <div class="publication-note">
-      <sup>†</sup> Co-first authors
-      &nbsp;&nbsp;
-      <sup>*</sup> Corresponding author
+      {% if has_cofirst %}<sup>†</sup> Co-first authors{% endif %}
+      {% if has_cofirst and has_corr %}&nbsp;&nbsp;{% endif %}
+      {% if has_corr %}<sup>*</sup> Corresponding author{% endif %}
     </div>
+    {% endif %}
   </div>
   {% endif %}
 
@@ -55,11 +59,15 @@
       {% endfor %}
     </ul>
 
+    {% assign has_cofirst = false %}{% assign has_corr = false %}
+    {% for pub in publications.international_papers %}{% for author in pub.authors %}{% if author.coauthor %}{% assign has_cofirst = true %}{% endif %}{% if author.corresponding %}{% assign has_corr = true %}{% endif %}{% endfor %}{% endfor %}
+    {% if has_cofirst or has_corr %}
     <div class="publication-note">
-      <sup>†</sup> Co-first authors
-      &nbsp;&nbsp;
-      <sup>*</sup> Corresponding author
+      {% if has_cofirst %}<sup>†</sup> Co-first authors{% endif %}
+      {% if has_cofirst and has_corr %}&nbsp;&nbsp;{% endif %}
+      {% if has_corr %}<sup>*</sup> Corresponding author{% endif %}
     </div>
+    {% endif %}
   </div>
   {% endif %}
 
