@@ -89,7 +89,16 @@
     color: var(--fg-color-title-sm);
     font-style: italic;
   }
-  
+
+  .pub-doi {
+    color: var(--fg-color-title-sm);
+    text-decoration: none;
+  }
+
+  .pub-doi:hover {
+    text-decoration: underline;
+  }
+
   .pub-status {
     color: #999 !important;
     font-size: 0.9em !important;
