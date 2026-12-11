@@ -65,7 +65,8 @@ publications:
       title: "An Exact Algorithm for Dry Bulk Berth Scheduling with Maintenance and Vessel Shifting Considerations"
       journal: ""
       status: "In preparation"
-      
+
+  international_papers:
     - authors:
         - name: "J. Kim"
           coauthor: true
@@ -78,8 +79,8 @@ publications:
       year: 2026
       title: "Efficient Nurse Rostering via Feasibility Restoration and Lexicographic Optimization"
       journal: "Annals of Operations Research"
-      status: "In press"
-      
+      doi: "10.1007/s10479-026-07458-6"
+
   international:
     - authors:
         - name: "H. Kim"
@@ -284,4 +285,4 @@ awards:
     year: "2025"
     details: "Awarded KRW 3,250,000 (round-trip airfare support)."
 
-last_updated: "Nov 20, 2026"
+last_updated: "Dec 11, 2026"
